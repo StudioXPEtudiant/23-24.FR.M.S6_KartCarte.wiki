@@ -13,6 +13,3 @@
 
 
 [[Dévellopeur]]
-
-
-[[épiquement nul]]
