@@ -10,7 +10,7 @@
 [[légendaire]]
 
 
-[[Dévelloper]]
+[[Dévellopeur]]
 
 
 [[épiquement nul]]
