@@ -21,4 +21,4 @@ Welcome to the 24-25.FR.M.S6_KartCarte wiki!
 * sdfsdfs
 
 
-""Game play""
+[[game play]]
