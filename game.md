@@ -1,0 +1,1 @@
+A chaque fin de tour le joueur perd 1 d'essence. Il peut choisir si il transforme sa carte en essence ou l'utiliser
