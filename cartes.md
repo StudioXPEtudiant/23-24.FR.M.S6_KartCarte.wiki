@@ -1,10 +1,10 @@
 [[commune]]
 
 
+[[ordinaire]]
+
+
 [[rare]]
-
-
-[[épique]]
 
 
 [[légendaire]]
