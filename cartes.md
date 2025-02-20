@@ -1,0 +1,12 @@
+[[commune]]
+
+
+[[rare]]
+
+
+
+[[épique]]
+
+
+
+[[légendaire]]
