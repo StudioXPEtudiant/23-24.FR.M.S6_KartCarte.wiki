@@ -1,0 +1,1 @@
+KartCarte est un jeux de kart/carte qui ce joue en tour par tour. Contre des bots. Avec un système de Deck. A chaque tour on pioche une carte et on choisit si on veut la transformer en essence ou utiliser sa compétence.
