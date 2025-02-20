@@ -6,11 +6,11 @@ Welcome to the 24-25.FR.M.S6_KartCarte wiki!
 
 ### petit
 
-**ff **
+**ff**
 
-* ffsdf*
+*ffsdf*
 
-***sdfgd ***
+***sdfgd***
 
 1. sdf
 2.  sdfsdg 
