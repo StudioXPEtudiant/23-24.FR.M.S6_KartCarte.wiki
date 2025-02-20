@@ -1,11 +1,11 @@
-Welcome to the 24-25.FR.M.S6_KartCarte wiki!
-
+Welcome to the[[game play]] 24-25.FR.M.S6_KartCarte wiki!
+[[game play]]
 # gros
 
 ## moyen
 
 ### petit
-
+[[game play]]
 **ff**
 
 ***
