@@ -1,4 +1,4 @@
-Nom = chance du ddébutant
+Nom = chance du débutant
 
 Fuel = 04
 
