@@ -1,1 +1,4 @@
-normal fuel >= 2
+rare 
+
+fuel > = 3
+
