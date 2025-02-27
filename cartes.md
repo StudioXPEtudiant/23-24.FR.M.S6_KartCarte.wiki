@@ -1,7 +1,5 @@
 [[épiquement nul]]
 
-[[commune]]
-
 
 [[ordinaire]]
 
