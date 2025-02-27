@@ -7,3 +7,9 @@ fuel >= 2
 [[Turbo]]
 
 [[Repioche]]
+
+[[boost temporaire]]
+
+[[sabotage]]
+
+[[triche]]
