@@ -1,1 +1,6 @@
-Carte troll il faut les avoir sinon game loose
+Carte troll il ne faut pas les avoir sinon game loose
+
+fuel  <= 1
+
+[[C'est la sauce]]
+ 
