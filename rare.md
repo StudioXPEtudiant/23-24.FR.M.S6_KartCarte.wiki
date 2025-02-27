@@ -1,1 +1,1 @@
-rare
+normal fuel >= 2
