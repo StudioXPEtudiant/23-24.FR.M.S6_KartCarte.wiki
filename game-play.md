@@ -4,16 +4,16 @@ KartCarte
  [[Les bases]]
 
 
- [[game]]
+ [[Game]]
 
 
- [[cartes]]
+ [[Cartes]]
 
 
- [[kart]]
+ [[Kart]]
 
 
- [[les maps]]
+ [[Les maps]]
 
 
  [[Condition de win]]
