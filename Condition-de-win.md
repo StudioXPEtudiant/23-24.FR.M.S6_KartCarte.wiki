@@ -3,3 +3,5 @@
 premier arriver gagne
 
 Si PV=0 → Death
+
+Si tout les adversaire sont morts = win
