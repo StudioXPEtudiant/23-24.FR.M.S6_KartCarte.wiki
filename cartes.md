@@ -1,13 +1,13 @@
 [[épiquement nul]]
 
 
-[[ordinaire]]
+[[Ordinaire]]
 
 
-[[rare]]
+[[Rare]]
 
 
-[[légendaire]]
+[[Légendaire]]
 
 
 [[Dévellopeur]]
