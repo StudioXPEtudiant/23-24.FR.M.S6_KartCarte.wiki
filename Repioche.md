@@ -2,4 +2,7 @@ Nom = Repioche
 
 Fuel = 02
 
-Fonction = Piocher une carte
+Effet = +1Cart
+
+Def effet = Piocher une carte
+
