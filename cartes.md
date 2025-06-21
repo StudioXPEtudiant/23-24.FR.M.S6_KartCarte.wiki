@@ -1,13 +1,13 @@
-[[épiquement nul]]
+[[épiquement nul Niveau 0]]
 
 
-[[Ordinaire]]
+[[Ordinaire Niveau 1]]
 
 
-[[Rare]]
+[[Rare Niveau 2]]
 
 
-[[Légendaire]]
+[[Légendaire Niveau 3]]
 
 
-[[Dévellopeur]]
+[[Développeur Niveau 9]]
