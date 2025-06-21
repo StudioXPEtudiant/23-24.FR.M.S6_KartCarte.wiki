@@ -9,7 +9,7 @@ fuel >= 2
 
 [[Repioche]]
 
-[[boost temporaire]]
+[[Turbo Bancale]]
 
 [[sabotage]]
 
