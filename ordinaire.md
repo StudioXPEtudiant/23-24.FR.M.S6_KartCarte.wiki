@@ -1,3 +1,4 @@
+Niveau 1
 normal
 fuel >= 2
 
