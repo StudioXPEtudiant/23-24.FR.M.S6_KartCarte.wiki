@@ -1,4 +1,5 @@
-Welcome to the 24-25.FR.M.S6_KartCarte wiki!
+Welcome to the 24-25.FR.M.S6_KartCarte wiki! je termine la scene pour la semaine pro tkt 
+
 
 [[game play]]
 
