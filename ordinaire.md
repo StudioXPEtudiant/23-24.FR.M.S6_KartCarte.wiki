@@ -13,4 +13,4 @@ fuel >= 2
 
 [[sabotage]]
 
-[[triche]]
+[[stop]]
