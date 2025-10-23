@@ -1,4 +1,4 @@
-Nom = triche
+Nom = stop
 
 Fuel = 02
 
