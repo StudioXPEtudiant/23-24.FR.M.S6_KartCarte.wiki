@@ -2,6 +2,6 @@ Nom = chance du débutant
 
 Fuel = 04
 
+effet = +
 
-
-Fonction = vous piochez au prochain tour une carte rare ou légendaire
+Def effet = vous piochez immédiatement une carte rare ou légendaire
