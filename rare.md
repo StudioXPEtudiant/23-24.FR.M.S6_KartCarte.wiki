@@ -10,3 +10,7 @@ fuel > = 3
 [[Je suis rapide]]
 
 [[Bonne action]]
+
+[[Coup de poker]]
+
+[[Viens là]]
