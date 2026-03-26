@@ -19,4 +19,4 @@ fuel >= 2
 
 [[Repli Stratégique]]
 
-[[prendre l'aspiration]]
+[[Prendre l'aspiration]]
