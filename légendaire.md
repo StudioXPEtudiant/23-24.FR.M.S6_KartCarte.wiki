@@ -4,4 +4,6 @@ Niveau 3
 
 Fuel > = 05
 
-[[]]
+[[La légende]]
+
+[[Blizzard]]
