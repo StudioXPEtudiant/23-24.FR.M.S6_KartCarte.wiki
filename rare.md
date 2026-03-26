@@ -7,4 +7,6 @@ fuel > = 3
 
 [[Nitro]]
 
-[[]]
+[[Je suis rapide]]
+
+[[Bonne action]]
