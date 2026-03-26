@@ -1,4 +1,4 @@
-Nom = Turbo Bancale
+Nom = Nouvelle Strat
 
 Fuel = 02
 
