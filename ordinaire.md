@@ -14,3 +14,9 @@ fuel >= 2
 [[sabotage]]
 
 [[stop]]
+
+[[Nouvelle Strat]]
+
+[[Repli Stratégique]]
+
+[[prendre l'aspiration]]
