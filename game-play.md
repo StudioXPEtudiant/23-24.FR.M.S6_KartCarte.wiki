@@ -18,4 +18,6 @@ KartCarte
 
  [[Condition de win]]
 
+ [[Autre]]
+
 
